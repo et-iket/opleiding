@@ -1,0 +1,37 @@
+        header {background-color: #023332; width: 426px; height: 100px}       
+        footer {background-color: #023332; width: 426px; height: 100px}
+        table {border-style: solid; border-width: 4px; border-color: firebrick;}
+        td {width: 100px; heigth: 50px;}
+
+        h1 {color: #d0afff}
+        h2 {color: rgb(215, 200, 199)}
+
+        #pink {background-color: pink;}
+        #blue {background-color: blue;}
+        #darkgreen {background-color: darkgreen;}
+        #grey {background-color: grey;}
+
+        #purple {background-color: purple;}
+        #red {background-color: red;}
+        #violet {background-color: violet;}
+        #yellow {background-color: yellow;}
+
+        #salmon {background-color: salmon;}
+        #khaki {background-color: khaki;}
+        #azure {background-color: azure;}
+        #tan {background-color: tan;}
+
+        #cyan {background-color: cyan;}
+        #indigo {background-color: indigo;}
+        #ivory {background-color: ivory;}
+        #silver {background-color: silver;}
+
+        #pink span {background-color: brown;}
+        #darkgreen span {background-color: aliceblue;}
+        #purple span {background-color: bisque;}
+        #violet span {background-color: lightskyblue;}
+
+        #salmon span {background-color: lime;}
+        #azure span {background-color: rebeccapurple;}
+        #cyan span {background-color: plum;}
+        #ivory span {background-color: wheat;}
