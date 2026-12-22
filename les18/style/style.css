@@ -71,11 +71,15 @@ h4 {
     display: flex;}
 
 
+
 @media only screen and (max-width: 628px) {
 
-body {padding-right: 8px; background-color: #ff0000;}
+    
+body {padding-right: 8px;}
 
 }
+
+
 
 @media only screen and (max-width: 991px) {
         
